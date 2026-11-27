@@ -1,0 +1,1558 @@
+asli,hasil,alasan,jumlah
+yg,yang,kamus,721
+aja,saja,kamus,316
+ga,tidak,kamus,279
+gak,tidak,kamus,209
+udah,sudah,kamus,178
+kalo,kalau,kamus,149
+pak,bapak,kamus,122
+utk,untuk,kamus,117
+cuma,hanya,kamus,111
+duit,uang,kamus,110
+saya,aku,kamus,107
+nabung,nasbung,typo (fuzzy),95
+jt,juta,kamus,88
+gimana,bagaimana,kamus,69
+klo,kalau,kamus,63
+tuh,itu,kamus,62
+dgn,dengan,kamus,61
+emang,memang,kamus,60
+si,sih,kamus,59
+tak,tidak,kamus,59
+tp,tapi,kamus,59
+gw,gue,kamus,59
+bakal,akan,kamus,58
+sdh,sudah,kamus,58
+ma,sama,kamus,57
+udh,sudah,kamus,56
+jg,juga,kamus,53
+nih,ini,kamus,51
+gue,aku,kamus,51
+dr,dari,kamus,51
+pake,pakai,kamus,49
+jd,jadi,kamus,48
+bgt,banget,kamus,46
+banget,sekali,kamus,45
+lg,lagi,kamus,43
+dah,deh,kamus,43
+dg,dengan,kamus,42
+dll,dsb,kamus,42
+kayak,seperti,kamus,42
+iuaran,iuran,typo (fuzzy),41
+tdk,tidak,kamus,40
+gua,aku,kamus,40
+org,orang,kamus,40
+skrg,sekarang,kamus,36
+dapet,dapat,kamus,36
+asabri,asari,typo (fuzzy),35
+gini,begini,kamus,35
+gitu,begitu,kamus,33
+bener,benar,kamus,33
+minta,meminta,kamus,33
+kaya,kayak,kamus,33
+anda,kamu,kamus,32
+jgn,jangan,kamus,32
+bs,bisa,kamus,32
+ni,ini,kamus,32
+sampe,sampai,kamus,32
+gk,tidak,kamus,31
+buzzer,buzer,huruf berulang,28
+kl,kalau,kamus,28
+blm,belum,kamus,28
+lo,kamu,kamus,28
+dpt,dapat,kamus,28
+nggak,tidak,kamus,27
+trus,terus,kamus,27
+tolol,bodoh,kamus,27
+ngapain,mengapai,kamus,26
+jan,jangan,kamus,26
+thn,tahun,kamus,25
+kek,kayak,kamus,25
+th,tahun,kamus,24
+bang,kakak,kamus,24
+krn,karena,kamus,24
+gmn,bagaimana,kamus,24
+rmh,rumah,kamus,21
+loe,lo,kamus,21
+ntar,entar,kamus,21
+ngga,enggak,kamus,21
+tetep,tetap,kamus,21
+sm,sama,kamus,21
+rb,ribu,kamus,20
+dipake,dipakai,kamus,20
+liat,lihat,kamus,19
+iki,ini,kamus,19
+trs,terus,kamus,18
+the,sebuah,kamus,18
+taun,tahun,kamus,17
+ttg,tentang,kamus,17
+you,kamu,kamus,15
+yaa,ya,kamus,15
+bsa,bisa,kamus,15
+cm,cuma,kamus,15
+nanya,tanya,kamus,15
+ama,sama,kamus,15
+mas,kakak,kamus,15
+sy,saya,kamus,15
+ngurus,mengurus,kamus,14
+bu,ibu,kamus,14
+emg,memang,kamus,14
+by,dari,kamus,14
+to,tapi,kamus,14
+ngomong,mengomong,kamus,14
+bakalan,akan,kamus,14
+maksa,masa,typo (fuzzy),14
+beneran,benaran,kamus,14
+dimana,di mana,pisah di/ke/dari,14
+tu,itu,kamus,14
+mk,maka,kamus,13
+abis,habis,kamus,13
+tsb,tersebut,kamus,13
+hrs,harus,kamus,13
+milih,memilih,kamus,13
+pd,pada,kamus,13
+kudu,harus,kamus,13
+kemana,ke mana,pisah di/ke/dari,13
+dibawah,di bawah,pisah di/ke/dari,13
+jdi,jadi,kamus,13
+nunggu,menunggu,kamus,13
+temen,teman,kamus,13
+bayangin,bayangkan,kamus,12
+silahkan,silakan,kamus,12
+pengen,pengin,kamus,12
+keluar,ke luar,pisah di/ke/dari,12
+x,kali,kamus,12
+mulu,selalu,kamus,11
+naikin,naikkan,afiks slang,11
+mo,mau,kamus,11
+wae,saja,kamus,11
+dn,dan,kamus,11
+kasian,kasihan,kamus,11
+belom,belum,kamus,11
+kayanya,seperti,kamus,11
+salma,salkma,typo (fuzzy),11
+capek,kesal,kamus,10
+bln,bulan,kamus,10
+dlm,dalam,kamus,10
+cuman,hanya,kamus,10
+bkn,bukan,kamus,10
+drpd,daripada,kamus,10
+diatas,di atas,pisah di/ke/dari,10
+skrng,sekarang,kamus,10
+nyari,mencari,kamus,10
+min,admin,kamus,10
+guys,teman,kamus,9
+nambah,bertambah,kamus,9
+ngerti,mengerti,kamus,9
+k,kak,kamus,9
+tpi,tapi,kamus,9
+gamau,enggak mau,kamus,9
+amat,sekali,kamus,9
+klu,kalau,kamus,9
+mikirin,memikirkan,kamus,9
+nyalon,nyalong,typo (fuzzy),9
+tuk,untuk,kamus,9
+on,nyala,kamus,9
+ko,kok,kamus,8
+kedepan,ke depan,pisah di/ke/dari,8
+ketawa,tawa,kamus,8
+brp,berapa,kamus,8
+kaga,kagak,kamus,8
+kemaren,kemarin,kamus,8
+indo,indonesia,kamus,8
+kelar,selesai,kamus,8
+kyk,kayak,kamus,8
+motong,moutong,typo (fuzzy),8
+ngak,enggak,kamus,8
+msh,masih,kamus,8
+all,semua,kamus,8
+mak,ibu,kamus,8
+anjir,anjing,kamus,8
+yuk,ayo,kamus,8
+uda,sudah,kamus,8
+wis,sudah,kamus,8
+ngomongin,mengomongkan,kamus,7
+males,malas,kamus,7
+koq,kok,kamus,7
+yah,ya,kamus,7
+untk,untuk,kamus,7
+yak,ya,kamus,7
+kerjaan,pekerjaan,kamus,7
+kesel,kesal,kamus,7
+karna,karena,kamus,7
+student,siswa,kamus,7
+jogja,joja,typo (fuzzy),7
+ato,atau,kamus,7
+lgsg,langsung,kamus,7
+bego,bodoh,kamus,7
+jaman,zaman,kamus,7
+nutupin,menutupi,kamus,7
+aj,saja,kamus,7
+fix,tetap,kamus,7
+gajelas,enggak jelas,kamus,7
+lbh,lebih,kamus,7
+beres,selesai,kamus,7
+cape,capek,kamus,6
+dri,dari,kamus,6
+m,sama,kamus,6
+real,nyata,kamus,6
+cok,jancuk,kamus,6
+kak,kakak,kamus,6
+wa,whatsapp,kamus,6
+nga,enggak,kamus,6
+mw,mau,kamus,6
+in,ini,kamus,6
+inget,ingat,kamus,6
+ujug,akhir,kamus,6
+diem,diam,kamus,6
+bangke,bangkai,kamus,6
+is,adalah,kamus,6
+itung,hitung,kamus,6
+byk,banyak,kamus,6
+dicairin,dicairkan,afiks slang,6
+ndak,indak,kamus,6
+lha,lah,kamus,6
+spt,seperti,kamus,6
+bnyk,banyak,kamus,6
+goblokkk,goblok,kamus,6
+kmrn,kemarin,kamus,6
+gpp,enggak apa-apa,kamus,6
+khan,kan,kamus,6
+lgi,lagi,kamus,6
+beliin,membelikan,kamus,6
+sbg,sebagai,kamus,6
+jk,jika,kamus,5
+ape,apa,kamus,5
+nikmatin,menikmati,kamus,5
+dmn,dimana,kamus,5
+didepan,di depan,pisah di/ke/dari,5
+da,sudah,kamus,5
+waduh,aduh,kamus,5
+sblm,sebelum,kamus,5
+mba,mbak,kamus,5
+nutup,nuup,typo (fuzzy),5
+ngurusin,mengurusi,kamus,5
+sebenernya,sebenarnya,kamus,5
+denger,dengar,kamus,5
+ampe,sampai,kamus,5
+gausah,enggak usah,kamus,5
+invest,inves,typo (fuzzy),5
+dlu,dulu,kamus,5
+ad,ada,kamus,5
+dl,dulu,kamus,5
+elu,lu,kamus,5
+ilang,hilang,kamus,5
+negri,negeri,kamus,5
+gt,begitu,kamus,5
+gabisa,enggak bisa,kamus,5
+nda,indak,kamus,5
+hadeh,aduh,kamus,5
+disini,di sini,pisah di/ke/dari,5
+dipajakin,dipajakkan,afiks slang,5
+bpk,bapak,kamus,5
+ny,nya,kamus,5
+plus,tambah,kamus,5
+tk,tak,kamus,5
+opsi,pilihan,kamus,5
+nyampe,sampai,kamus,5
+text,obrol,kamus,5
+cairin,cairkan,afiks slang,5
+bg,bang,kamus,5
+up,atas,kamus,5
+krna,karena,kamus,5
+palestine,palestina,typo (fuzzy),5
+blom,belum,kamus,5
+nyalahin,menyalahkan,kamus,5
+bgmn,bagaimana,kamus,5
+masing,maising,typo (fuzzy),5
+dikeluarin,dikeluarkan,afiks slang,4
+sj,saja,kamus,4
+muter,munter,typo (fuzzy),4
+ngasih,mengasih,kamus,4
+msih,masih,kamus,4
+ttp,tetap,kamus,4
+pingin,pengin,kamus,4
+boro,jangan,kamus,4
+boss,bos,kamus,4
+alhamdulillah,alhamdulilah,kamus,4
+gtu,begitu,kamus,4
+my,punyaku,kamus,4
+brapa,berapa,kamus,4
+diitung,ditung,huruf berulang,4
+story,cerita,kamus,4
+pinter,pintar,kamus,4
+bbrp,beberapa,kamus,4
+sik,masih,kamus,4
+bayarin,bayarkan,afiks slang,4
+dinaikin,dinaikkan,afiks slang,4
+gelem,gelemo,typo (fuzzy),4
+ajah,saja,kamus,4
+blg,bilang,kamus,4
+pantes,pantas,kamus,4
+skg,sekarang,kamus,4
+pajakin,pajakkan,afiks slang,4
+eaa,ya,huruf berulang + kamus,4
+engga,enggak,kamus,4
+enggak,tidak,kamus,4
+full,penuh,kamus,4
+pagii,pagi,kamus,4
+smp,sampai,kamus,4
+pangil,panggil,typo (fuzzy),4
+smpe,sampai,kamus,4
+yo,ya,kamus,4
+planga,plang,typo (fuzzy),4
+kumpulin,kumpulkan,afiks slang,4
+ngajuin,mengajukan,kamus,4
+gatau,enggak tau,kamus,4
+pdhal,padahal,kamus,4
+duid,uang,kamus,4
+nyusahin,menyusahkan,kamus,4
+pakek,pakai,kamus,4
+uttk,untuk,huruf berulang + kamus,4
+yaaa,ya,kamus,4
+keliatan,kelihatan,kamus,4
+cuk,jancuk,kamus,4
+tim,grup,kamus,4
+that,itu,kamus,4
+masi,masih,kamus,4
+dh,deh,kamus,4
+anies,anis,typo (fuzzy),4
+plongo,plong,typo (fuzzy),4
+bumiputera,bumiputra,typo (fuzzy),4
+co,cowok,kamus,4
+cmn,cuman,kamus,4
+kawan,teman,kamus,4
+mang,memang,kamus,4
+jga,juga,kamus,4
+kyknya,kayaknya,kamus,4
+asu,anjing,kamus,4
+nnti,nanti,kamus,4
+tai,tahi,kamus,4
+fak,anjing,kamus,3
+kebayang,terbayang,kamus,3
+resign,resin,typo (fuzzy),3
+sense,sensei,typo (fuzzy),3
+nt,nanti,kamus,3
+jkt,jakarta,kamus,3
+pa,apa,kamus,3
+narik,menarik,kamus,3
+not,tidak,kamus,3
+gada,enggak ada,kamus,3
+mbayari,mayari,typo (fuzzy),3
+emak,ibu,kamus,3
+kebawah,ke bawah,pisah di/ke/dari,3
+nerima,menerima,kamus,3
+point,titik,kamus,3
+abah,bapak,kamus,3
+ky,kaya,kamus,3
+next,lanjut,kamus,3
+dst,dsb,kamus,3
+duh,aduh,kamus,3
+dzolim,dolim,typo (fuzzy),3
+kakakkk,kakak,kamus,3
+nder,teman,kamus,3
+keatas,ke atas,pisah di/ke/dari,3
+kt,kita,kamus,3
+pan,kapan,kamus,3
+junto,juncto,typo (fuzzy),3
+gaes,teman,kamus,3
+mbak,kakak,kamus,3
+ngakak,mengakak,kamus,3
+gae,buat,kamus,3
+pudyo,puyo,typo (fuzzy),3
+out,keluar,kamus,3
+say,sayang,kamus,3
+kg,tidak,kamus,3
+please,tolong,kamus,3
+masukin,memasukkan,kamus,3
+mrk,mereka,kamus,3
+maen,main,kamus,3
+mreka,mereka,kamus,3
+ngerasain,merasai,kamus,3
+samain,samakan,afiks slang,3
+ijin,izin,kamus,3
+ohh,oh,kamus,3
+happy,senang,kamus,3
+herman,heran,typo (fuzzy),3
+kepake,pakai,kamus,3
+really,benar,kamus,3
+hrsnya,harusnya,kamus,3
+ngeliat,melihat,kamus,3
+rkyat,rukyat,typo (fuzzy),3
+mmg,memang,kamus,3
+rasain,rasai,kamus,3
+je,saja,kamus,3
+make,memakai,kamus,3
+nilep,nile,typo (fuzzy),3
+gasi,tidak,kamus,3
+home,rumah,kamus,3
+gegara,karena,kamus,3
+kpd,kepada,kamus,3
+plis,tolong,kamus,3
+naek,naik,kamus,3
+ortu,orang tua,kamus,3
+na,nya,kamus,3
+maneh,mandeh,typo (fuzzy),3
+ginian,beginian,kamus,3
+keknya,kayaknya,kamus,3
+sdg,sedang,kamus,3
+malakin,malakkan,afiks slang,3
+sby,surabaya,kamus,3
+knp,kenapa,kamus,3
+pertamina,pertamini,typo (fuzzy),3
+ngatur,mengatur,kamus,3
+gass,gas,kamus,3
+tambahin,tambahkan,kamus,3
+blum,belum,kamus,3
+adl,adalah,kamus,3
+balikin,balikkan,afiks slang,3
+anjg,anjing,kamus,3
+ajuin,ajukan,afiks slang,3
+sndiri,sendiri,kamus,3
+dilanjutin,dilanjutkan,afiks slang,3
+transport,transpor,typo (fuzzy),3
+tah,teh,kamus,3
+apple,aple,huruf berulang,3
+diluar,di luar,pisah di/ke/dari,3
+belain,membela,kamus,3
+anj,anjing,kamus,3
+so,sok,kamus,3
+taek,tahi,kamus,3
+bntuk,buntuk,typo (fuzzy),3
+deket,dekat,kamus,3
+yh,ya,kamus,3
+apus,hapus,kamus,3
+ud,sudah,kamus,3
+acc,terima,kamus,3
+stlh,setelah,kamus,3
+we,kita,kamus,3
+disana,di sana,pisah di/ke/dari,3
+tnp,tanpa,kamus,3
+do,di,kamus,3
+anying,anjing,kamus,3
+bokap,bapak,kamus,3
+donk,dong,kamus,3
+yaudah,yasudah,kamus,3
+adek,adik,kamus,3
+stress,stres,kamus,3
+abang,kakak,kamus,3
+hrus,harus,kamus,2
+ketiwi,tawa,kamus,2
+taemin,temin,typo (fuzzy),2
+branding,banding,typo (fuzzy),2
+rasah,rasuah,typo (fuzzy),2
+dibatalin,dibatalkan,afiks slang,2
+mbulet,mulet,typo (fuzzy),2
+dibandingin,dibandingkan,afiks slang,2
+brarti,berarti,kamus,2
+piye,bagaimana,kamus,2
+taii,tahi,kamus,2
+briefing,brifing,typo (fuzzy),2
+dibalikin,dibalikkan,afiks slang,2
+dibeliin,dibelin,huruf berulang,2
+meneh,lagi,kamus,2
+pinjem,pinjam,kamus,2
+njir,anjir,kamus,2
+ngumpul,ngumul,typo (fuzzy),2
+saking,sampai,kamus,2
+saint,sait,typo (fuzzy),2
+saiki,sekarang,kamus,2
+apo,apa,kamus,2
+ttd,tadi,huruf berulang + kamus,2
+harto,hart,typo (fuzzy),2
+hayo,ayo,kamus,2
+pgn,pengin,kamus,2
+bool,bol,huruf berulang,2
+pi,tapi,kamus,2
+menghisap,mengisap,typo (fuzzy),2
+br,baru,kamus,2
+kite,kita,kamus,2
+nnt,nanti,kamus,2
+suko,suka,kamus,2
+super,sangat,kamus,2
+taik,tahi,kamus,2
+kirain,mengira,kamus,2
+return,retur,typo (fuzzy),2
+nonton,menonton,kamus,2
+member,memberi,typo (fuzzy),2
+or,orang,kamus,2
+kiayi,kiai,typo (fuzzy),2
+kesini,ke sini,pisah di/ke/dari,2
+ngadain,mengadakan,kamus,2
+inih,ini,kamus,2
+bantuin,bantukan,afiks slang,2
+double,duble,typo (fuzzy),2
+keluarin,mengeluarkan,kamus,2
+darimana,dari mana,pisah di/ke/dari,2
+tunjukin,tunjukkan,kamus,2
+oon,nyala,huruf berulang + kamus,2
+kelen,kalian,kamus,2
+join,gabung,kamus,2
+nyimpen,menyimpan,kamus,2
+praktek,praktik,kamus,2
+pr,tugas,kamus,2
+ono,sono,kamus,2
+kaan,kan,kamus,2
+tgl,tanggal,kamus,2
+inii,ini,kamus,2
+kakean,kaken,typo (fuzzy),2
+macem,macam,kamus,2
+tekotok,tektok,typo (fuzzy),2
+class,kelas,kamus,2
+kalok,kalo,kamus,2
+kam,kamu,kamus,2
+maap,maaf,kamus,2
+c,sih,kamus,2
+ln,lain,kamus,2
+nyusul,menyusul,kamus,2
+lol,tertawa,kamus,2
+terapin,terapkan,afiks slang,2
+taperi,taper,typo (fuzzy),2
+de,dek,kamus,2
+bandingin,bandingkan,kamus,2
+prlu,perlu,kamus,2
+belike,belik,typo (fuzzy),2
+kesana,ke sana,pisah di/ke/dari,2
+usa,usah,kamus,2
+ayoo,ayo,kamus,2
+us,kami,kamus,2
+badjingan,bajingan,typo (fuzzy),2
+dengerin,dengarkan,kamus,2
+puter,putar,kamus,2
+pulak,pula,kamus,2
+urusin,mengurusi,kamus,2
+pu,punya,kamus,2
+kencengin,kencengkan,afiks slang,2
+bagimana,bagaimana,typo (fuzzy),2
+jadiin,jadikan,kamus,2
+market,maret,typo (fuzzy),2
+taon,tahun,kamus,2
+kenceng,kencang,kamus,2
+kemenpupr,kemen pupr,typo (fuzzy),2
+plan,rencana,kamus,2
+belaga,berlaga,typo (fuzzy),2
+dear,sayang,kamus,2
+professor,profesor,huruf berulang,2
+jelasin,jelaskan,afiks slang,2
+under,unde,typo (fuzzy),2
+brtanya,bertanya,typo (fuzzy),2
+what,apa,kamus,2
+stop,berhenti,kamus,2
+dijadiin,dijadikan,kamus,2
+disalahin,disalahkan,afiks slang,2
+error,gangguan,kamus,2
+kpn,kapan,kamus,2
+nangis,menangis,kamus,2
+setaun,tahun,kamus,2
+set,setengah,kamus,2
+yng,yang,kamus,2
+faham,paham,kamus,2
+ajaa,saja,kamus,2
+yhh,ya,huruf berulang + kamus,2
+nadiem,nadim,typo (fuzzy),2
+feeling,perasaan,kamus,2
+aje,saja,kamus,2
+nabila,nabil,typo (fuzzy),2
+sendri,sendiri,kamus,2
+pelajarin,pelajarkan,afiks slang,2
+sliweran,seliweran,typo (fuzzy),2
+focus,fokus,kamus,2
+sempet,sempat,kamus,2
+for,untuk,kamus,2
+ajg,anjing,kamus,2
+sma,sama,kamus,2
+ngarang,mengarang,kamus,2
+gaada,enggak ada,kamus,2
+gabakal,enggak bakal,kamus,2
+smkin,semakin,kamus,2
+aing,aku,kamus,2
+entar,nanti,kamus,2
+ditanyain,ditanyakan,afiks slang,2
+siape,siap,typo (fuzzy),2
+dongo,dongos,typo (fuzzy),2
+ngajak,mengajak,kamus,2
+doi,dia,kamus,2
+doank,doang,kamus,2
+sihh,sih,kamus,2
+sk,suka,kamus,2
+pala,kepala,kamus,2
+dng,dengan,kamus,2
+neh,nih,kamus,2
+siapin,siapkan,afiks slang,2
+eeh,eh,huruf berulang,2
+ehh,eh,kamus,2
+napa,kenapa,kamus,2
+dkk,dsb,kamus,2
+negoro,negro,typo (fuzzy),2
+ngaku,mengaku,kamus,2
+skarang,sekarang,kamus,2
+adlh,adalah,kamus,2
+emangnya,memangnya,kamus,2
+ae,saja,kamus,2
+nayla,naya,typo (fuzzy),2
+employee,employe,huruf berulang,2
+sgt,sangat,kamus,2
+pdhl,padahal,kamus,2
+disamain,disamakan,afiks slang,2
+sluruh,seluruh,typo (fuzzy),2
+biarin,biarkan,kamus,2
+and,dan,kamus,2
+penghisap,pengisap,typo (fuzzy),2
+ngerasa,merasa,kamus,2
+ginting,ganteng,kamus,2
+bnyak,banyak,kamus,2
+smua,semua,kamus,2
+mnaikkan,menaikkan,typo (fuzzy),2
+split,pisah,kamus,2
+lanjutin,lanjutkan,kamus,2
+go,pergi,kamus,2
+anjeng,anjing,kamus,2
+going,goring,typo (fuzzy),2
+bocah,anak,kamus,2
+perioritas,prioritas,typo (fuzzy),2
+mkn,makin,kamus,2
+gorong,gonrong,typo (fuzzy),2
+anjingg,anjing,huruf berulang,2
+kmn,kemana,kamus,2
+miskinin,miskinkan,afiks slang,2
+kmarin,kemarin,kamus,2
+km,kamu,kamus,2
+bodat,boda,typo (fuzzy),2
+stock,stok,typo (fuzzy),2
+kluarga,keluarga,kamus,2
+trnyata,ternyata,kamus,2
+tuwir,tuwi,typo (fuzzy),2
+segitunya,sebegitunya,kamus,2
+alm,almarhum,kamus,2
+gasih,enggak sih,kamus,2
+sek,masih,kamus,2
+bhkn,bahkan,kamus,2
+akn,akan,kamus,2
+gapunya,enggak punya,kamus,2
+soale,sosale,typo (fuzzy),2
+gaperlu,tidak perlu,kamus,2
+lahh,lah,kamus,2
+am,sama,kamus,2
+ngasi,mengasih,kamus,2
+la,lah,kamus,2
+bhw,bahwa,kamus,2
+seh,sih,kamus,2
+kya,kaya,kamus,2
+open,buka,kamus,1
+oooo,o,huruf berulang,1
+paksin,paksi,afiks slang,1
+trjamin,terjamin,typo (fuzzy),1
+ortunya,orang tuanya,kamus,1
+ohhh,oh,huruf berulang + kamus,1
+tuuccchhh,tuh,huruf berulang + kamus,1
+tuuh,tuh,kamus,1
+opone,oponen,typo (fuzzy),1
+omongin,mengomongkan,kamus,1
+oknums,oknum,typo (fuzzy),1
+ttangga,tanga,huruf berulang,1
+our,kami,kamus,1
+trimakasih,terimakasih,typo (fuzzy),1
+online,daring,kamus,1
+turunin,turunkan,afiks slang,1
+tujuanx,tujuan,typo (fuzzy),1
+trmsk,termasuk,kamus,1
+trlalu,terlalu,kamus,1
+trpaksa,terpaksa,typo (fuzzy),1
+ttep,tetap,kamus,1
+trkecoh,terkecoh,typo (fuzzy),1
+paksain,memaksa,kamus,1
+trkumpul,terkumpul,typo (fuzzy),1
+truss,terus,huruf berulang + kamus,1
+oohh,oh,huruf berulang,1
+pakk,bapak,huruf berulang + kamus,1
+trsembunyi,tersembunyi,typo (fuzzy),1
+turu,tidur,kamus,1
+ooh,oh,kamus,1
+oneng,onteng,typo (fuzzy),1
+trsebut,tersebut,typo (fuzzy),1
+walach,walah,typo (fuzzy),1
+ogaaahhhh,ogah,huruf berulang,1
+ngk,enggak,kamus,1
+ngepost,ngepot,typo (fuzzy),1
+ngepres,ngeres,typo (fuzzy),1
+yahh,ya,kamus,1
+ngeselin,mengesalkan,kamus,1
+ngetik,mengetik,kamus,1
+yaallah,allah,kamus,1
+ngikutin,mengikuti,kamus,1
+ngilang,menghilang,kamus,1
+ngisi,nisi,typo (fuzzy),1
+woiii,woi,huruf berulang,1
+niru,meniru,kamus,1
+with,dengan,kamus,1
+wisan,wisman,typo (fuzzy),1
+ngopi,ngop,typo (fuzzy),1
+weeek,wig,huruf berulang + kamus,1
+ngritik,ngaritik,typo (fuzzy),1
+ngumbar,mengumbar,kamus,1
+weeee,kita,huruf berulang + kamus,1
+nie,ini,kamus,1
+niihh,nih,kamus,1
+yaiiiii,yai,huruf berulang,1
+ngeluarin,mengeluarkan,kamus,1
+ngelu,nelu,typo (fuzzy),1
+ngehina,menghina,kamus,1
+zionist,zionis,typo (fuzzy),1
+yyy,ya,huruf berulang + kamus,1
+yuuuk,yuk,kamus,1
+yosep,yose,typo (fuzzy),1
+yok,yuk,kamus,1
+ngamuk,namuk,typo (fuzzy),1
+ngantor,nganto,typo (fuzzy),1
+ngantri,mengantri,kamus,1
+ngapus,menghapus,kamus,1
+yha,ya,kamus,1
+ngara,ngarat,typo (fuzzy),1
+ngarep,mengharap,kamus,1
+ngasal,ngasa,typo (fuzzy),1
+yakult,yakut,typo (fuzzy),1
+yakkkk,ya,huruf berulang + kamus,1
+yakk,ya,kamus,1
+yakiinn,yakin,huruf berulang,1
+yakali,yakai,typo (fuzzy),1
+ngedukung,mendukung,kamus,1
+wayah,waya,typo (fuzzy),1
+nm,nama,kamus,1
+offline,luring,kamus,1
+nyindir,menyindir,kamus,1
+nyangkut,nyangku,typo (fuzzy),1
+ulan,ulang,kamus,1
+ujunge,ujung,typo (fuzzy),1
+nyaut,nyamut,typo (fuzzy),1
+nyengir,menyengir,kamus,1
+nyesek,menyesak,kamus,1
+nyimak,menyimak,kamus,1
+ugaln,ugal,typo (fuzzy),1
+udahlah,sudahlah,kamus,1
+udahan,sudah,kamus,1
+waw,wow,kamus,1
+udaahh,sudah,huruf berulang + kamus,1
+nyinyirin,nyinyir,kamus,1
+nyo,nya,kamus,1
+nyokap,ibu,kamus,1
+nyolong,mencolong,kamus,1
+u,untuk,kamus,1
+twt,twitter,kamus,1
+twit,twitter,kamus,1
+oalahhhh,oalah,huruf berulang,1
+nyambung,menyambung,kamus,1
+nyamar,namar,typo (fuzzy),1
+nyaleg,nyale,typo (fuzzy),1
+urgent,urgen,typo (fuzzy),1
+nongol,muncul,kamus,1
+warbiyasa,warbiasa,typo (fuzzy),1
+walopun,walau,kamus,1
+ntah,entah,kamus,1
+walo,walau,kamus,1
+ntr,entar,kamus,1
+nulis,menulis,kamus,1
+trilyunan,triliunan,typo (fuzzy),1
+nungguin,menunggu,kamus,1
+wajibin,wajibkan,afiks slang,1
+nunjuk,nunuk,typo (fuzzy),1
+waaah,wah,huruf berulang + kamus,1
+uud,sudah,huruf berulang + kamus,1
+nusuk,menusuk,kamus,1
+ush,usah,kamus,1
+nutut,nutu,typo (fuzzy),1
+nyaa,nya,kamus,1
+nyadar,menyadari,kamus,1
+nyaho,nyah,typo (fuzzy),1
+pamitn,pamitan,typo (fuzzy),1
+silaturhmi,silaturahmi,typo (fuzzy),1
+pangerang,pangeran,typo (fuzzy),1
+subjektifitas,subjektivitas,typo (fuzzy),1
+stunting,sunting,typo (fuzzy),1
+sampek,sampai,kamus,1
+samsul,sasul,typo (fuzzy),1
+stlah,slah,typo (fuzzy),1
+stelah,setelah,kamus,1
+sandra,sandera,typo (fuzzy),1
+saranin,menyarankan,kamus,1
+sasaranya,sasarannya,typo (fuzzy),1
+state,sate,typo (fuzzy),1
+saving,saing,typo (fuzzy),1
+stanting,santing,typo (fuzzy),1
+stand,stan,typo (fuzzy),1
+sayah,seayah,typo (fuzzy),1
+sbb,sebab,kamus,1
+ssttt,st,huruf berulang,1
+spy,supaya,kamus,1
+sprti,seperti,kamus,1
+scroll,gulir,kamus,1
+sdah,sudah,kamus,1
+spill,spil,huruf berulang,1
+sp,siapa,kamus,1
+sound,soun,typo (fuzzy),1
+sotoy,sok tau,kamus,1
+sam,sama,kamus,1
+subsisdi,subsisi,typo (fuzzy),1
+soliddddd,solid,huruf berulang,1
+salfok,salah fokus,kamus,1
+tabera,tambera,typo (fuzzy),1
+rek,teman,kamus,1
+relaaa,rela,huruf berulang,1
+repotttt,repot,huruf berulang,1
+syapa,sapa,typo (fuzzy),1
+sya,saya,kamus,1
+reti,sampai,kamus,1
+ribettt,ribet,huruf berulang,1
+ributin,meributkan,kamus,1
+right,benar,kamus,1
+romusha,romusa,typo (fuzzy),1
+rsss,rss,huruf berulang,1
+rumh,rumah,kamus,1
+rumsh,rush,typo (fuzzy),1
+sudh,sudah,kamus,1
+rungkaaaadddd,rungkad,huruf berulang,1
+s,si,kamus,1
+saaattt,sat,huruf berulang,1
+sadja,saja,typo (fuzzy),1
+succes,sukses,huruf berulang + kamus,1
+sahin,sahkan,afiks slang,1
+salahin,salahkan,kamus,1
+salary,salar,typo (fuzzy),1
+sorry,maaf,kamus,1
+seanjutnya,selanjutnya,typo (fuzzy),1
+raykat,rayat,typo (fuzzy),1
+serti,serati,typo (fuzzy),1
+service,layan,kamus,1
+sesuk,sesuku,typo (fuzzy),1
+setelh,setelah,typo (fuzzy),1
+setorin,setorkan,afiks slang,1
+setujuu,setuju,huruf berulang,1
+slalu,selalu,kamus,1
+seyogyanya,seyogianya,typo (fuzzy),1
+shalawatan,salawatan,typo (fuzzy),1
+share,bagi,kamus,1
+skrang,sekarang,kamus,1
+she,dia,kamus,1
+sklh,sekolah,kamus,1
+skaligus,sekaligus,kamus,1
+shinta,sinta,typo (fuzzy),1
+shit,tahi,kamus,1
+skalian,sekalian,typo (fuzzy),1
+sidah,sida,typo (fuzzy),1
+sie,sih,kamus,1
+sieee,sih,huruf berulang + kamus,1
+sintinggggg,sinting,huruf berulang,1
+sihhh,sih,kamus,1
+siih,sih,kamus,1
+simpen,simpan,kamus,1
+slama,selama,kamus,1
+seriuss,serius,huruf berulang,1
+sebel,kesal,kamus,1
+serem,seram,kamus,1
+sohib,rekat,kamus,1
+sebenrnya,sebenarnya,typo (fuzzy),1
+sebgian,sebagian,typo (fuzzy),1
+see,sih,kamus,1
+seeeh,sih,huruf berulang + kamus,1
+sobat,teman,kamus,1
+seengganya,seenggaknya,typo (fuzzy),1
+segeden,segede,typo (fuzzy),1
+sngaja,sengaja,kamus,1
+ngacung,ngancung,typo (fuzzy),1
+seger,segar,kamus,1
+smuanya,semuanya,typo (fuzzy),1
+smuaa,semua,huruf berulang + kamus,1
+sekalii,sekali,kamus,1
+sekarng,sekarang,kamus,1
+sekli,sekali,typo (fuzzy),1
+seko,dari,kamus,1
+sekolahin,sekolahkan,kamus,1
+selese,selesai,kamus,1
+semuaaa,semua,kamus,1
+seneng,senang,kamus,1
+sengsaraaaaa,sengsara,huruf berulang,1
+slh,salah,kamus,1
+rejeki,rezeki,kamus,1
+rausa,rusa,typo (fuzzy),1
+trilliun,triliun,huruf berulang,1
+peuting,puting,typo (fuzzy),1
+toll,tol,huruf berulang,1
+piyee,bagaimana,huruf berulang + kamus,1
+piyeee,bagaimana,huruf berulang + kamus,1
+place,pace,typo (fuzzy),1
+tmen,teman,kamus,1
+tlp,telepon,kamus,1
+tinggiin,tinggikan,afiks slang,1
+time,waktu,kamus,1
+planning,planing,huruf berulang,1
+tiasa,tasa,typo (fuzzy),1
+thun,tahun,kamus,1
+things,hal,kamus,1
+plesetkan,pelesetan,typo (fuzzy),1
+thing,tuhing,typo (fuzzy),1
+plg,pulang,kamus,1
+pling,paling,kamus,1
+than,tahan,kamus,1
+terzolimi,terzalimi,typo (fuzzy),1
+pls,tolong,kamus,1
+teruuusss,terus,huruf berulang + kamus,1
+terussss,terus,huruf berulang + kamus,1
+pluang,peluang,typo (fuzzy),1
+terkumoul,terkumpul,typo (fuzzy),1
+pindahin,pindahkan,afiks slang,1
+pesiunan,pensiunan,typo (fuzzy),1
+terhormar,terhormat,typo (fuzzy),1
+perusaahaan,perusahan,huruf berulang,1
+triliyun,trilyun,typo (fuzzy),1
+trial,tribal,typo (fuzzy),1
+trbuka,terbuka,typo (fuzzy),1
+peace,pece,typo (fuzzy),1
+tot,entot,kamus,1
+pekaes,pekas,typo (fuzzy),1
+pelaksanannya,pelaksananya,huruf berulang,1
+tooh,toh,huruf berulang,1
+pemerinta,pemerintah,typo (fuzzy),1
+pemwrintah,pemerintah,typo (fuzzy),1
+penanggungjawab,penanggung jawab,typo (fuzzy),1
+pencairana,pencairan,typo (fuzzy),1
+pengelolahan,pengelolaan,typo (fuzzy),1
+too,juga,kamus,1
+pengenaaan,pengenaan,huruf berulang,1
+penggunaane,penggunaan,typo (fuzzy),1
+penghianat,pengkhianat,typo (fuzzy),1
+pengsiunan,pensiunan,typo (fuzzy),1
+penhasilan,penghasilan,typo (fuzzy),1
+penyelengaraan,penyelengaran,huruf berulang,1
+people,orang,kamus,1
+perse,persen,typo (fuzzy),1
+tololll,bodoh,huruf berulang + kamus,1
+teriakin,teriakkan,afiks slang,1
+tepera,teperam,typo (fuzzy),1
+tahaan,tahan,huruf berulang,1
+taperaa,tapera,huruf berulang,1
+problem,masalah,kamus,1
+tapeda,tapea,typo (fuzzy),1
+tapara,tampara,typo (fuzzy),1
+proff,prof,huruf berulang,1
+progam,program,typo (fuzzy),1
+progrm,program,typo (fuzzy),1
+prokontra,pro kontra,typo (fuzzy),1
+prusahaan,perusahaan,typo (fuzzy),1
+ptongan,potongan,typo (fuzzy),1
+tanyarl,tanyal,typo (fuzzy),1
+tanem,tandem,typo (fuzzy),1
+puyeng,pusing,kamus,1
+tananan,tanaan,typo (fuzzy),1
+py,punya,kamus,1
+qurban,quran,typo (fuzzy),1
+raffi,rafi,huruf berulang,1
+rakjat,rakat,typo (fuzzy),1
+rakyaat,rakyat,huruf berulang,1
+rakyt,rakyat,typo (fuzzy),1
+ramein,ramekin,typo (fuzzy),1
+ramyat,rayat,typo (fuzzy),1
+range,rangeu,typo (fuzzy),1
+taiiiiikk,tahi,huruf berulang + kamus,1
+prnah,pernah,kamus,1
+printan,pintan,typo (fuzzy),1
+tempet,tepet,typo (fuzzy),1
+print,prit,typo (fuzzy),1
+temennya,temannya,kamus,1
+pmbayaran,pembayaran,typo (fuzzy),1
+pnggalangan,penggalangan,typo (fuzzy),1
+telp,telpon,kamus,1
+pnsiunan,pensiunan,typo (fuzzy),1
+pny,punya,kamus,1
+po,apa,kamus,1
+poksan,pokan,typo (fuzzy),1
+tebel,tebal,kamus,1
+td,tadi,kamus,1
+tbungan,tubungan,typo (fuzzy),1
+polll,pol,kamus,1
+pontang,pontrang,typo (fuzzy),1
+potongangaji,potongan baji,typo (fuzzy),1
+tauny,taun,typo (fuzzy),1
+tarikaan,tarikan,huruf berulang,1
+prampasan,perampasan,typo (fuzzy),1
+tapiii,tapi,huruf berulang + kamus,1
+tapers,taper,typo (fuzzy),1
+prcaya,percaya,typo (fuzzy),1
+priadi,pribadi,typo (fuzzy),1
+prime,primer,typo (fuzzy),1
+tapero,taper,typo (fuzzy),1
+timing,timin,typo (fuzzy),1
+aaaa,aa,huruf berulang,1
+ngaco,mengaco,kamus,1
+diikutin,dikutin,huruf berulang,1
+dikei,dike,typo (fuzzy),1
+dikasi,kasih,kamus,1
+dikantor,di kantor,pisah di/ke/dari,1
+dikadalin,dikadalkan,afiks slang,1
+diisep,disep,huruf berulang,1
+diinvestasiin,diinvestasikan,afiks slang,1
+diikhlasin,diikhlaskan,afiks slang,1
+dikemanain,dikemanakan,kamus,1
+dihadapin,dihadapkan,afiks slang,1
+digerusin,digeruskan,afiks slang,1
+digebukin,digebukkan,afiks slang,1
+digagalin,digagalkan,afiks slang,1
+digae,diae,typo (fuzzy),1
+dibutuhin,dibutuhkan,afiks slang,1
+dikeluhin,dikeluhkan,afiks slang,1
+diketawain,diketawakan,afiks slang,1
+dibilangin,dibilangkan,afiks slang,1
+dinego,dingo,typo (fuzzy),1
+diplanning,diplaning,huruf berulang,1
+dipikirin,dipikirkan,kamus,1
+dipelototin,dipelototkan,afiks slang,1
+dipasar,di pasar,pisah di/ke/dari,1
+diomelin,diomelkan,afiks slang,1
+dinggo,dingo,huruf berulang,1
+dimanfaatin,dimanfaatkan,afiks slang,1
+dikibulin,dikibulkan,afiks slang,1
+dimainin,dimainkan,afiks slang,1
+diliat,dilihat,kamus,1
+dilepasin,dilepaskan,afiks slang,1
+dilebihin,dilebihkan,afiks slang,1
+dikumpulin,dikumpulkan,afiks slang,1
+dikomporin,dikomporkan,afiks slang,1
+dibuatin,dibuatkan,afiks slang,1
+dibiarin,dibiarkan,kamus,1
+dipotongin,dipotongkan,afiks slang,1
+coming,comring,typo (fuzzy),1
+dapetin,mendapati,kamus,1
+dahal,padahal,kamus,1
+d,ada,kamus,1
+cri,cari,kamus,1
+cowo,cowok,kamus,1
+coookkkkkkkkkk,jancuk,huruf berulang + kamus,1
+cokkkkkkk,jancuk,huruf berulang + kamus,1
+deadline,batas waktu,kamus,1
+cokk,jancuk,huruf berulang + kamus,1
+cocokny,cocoknya,kamus,1
+client,klien,kamus,1
+ckup,cukup,kamus,1
+ciptain,ciptakan,kamus,1
+cieeee,cie,kamus,1
+dasyat,dahsyat,kamus,1
+dehh,deh,kamus,1
+dibelanjain,dibelanjakan,afiks slang,1
+dialihin,dialihkan,afiks slang,1
+dibelakang,di belakang,pisah di/ke/dari,1
+dibayarin,dibayarkan,afiks slang,1
+dibantuin,dibantukan,afiks slang,1
+dibancakin,dibancakkan,afiks slang,1
+dibacain,dibacakan,afiks slang,1
+diapain,diapakan,kamus,1
+dhuafa,duafa,typo (fuzzy),1
+dek,dik,kamus,1
+dholim,dolim,typo (fuzzy),1
+dewek,dewe,typo (fuzzy),1
+dengn,dengen,typo (fuzzy),1
+dengam,degam,typo (fuzzy),1
+demis,dermis,typo (fuzzy),1
+demand,deman,typo (fuzzy),1
+diporotin,diporotkan,afiks slang,1
+diputerin,diputerkan,afiks slang,1
+chaos,caos,typo (fuzzy),1
+entuk,etuk,typo (fuzzy),1
+even,bahkan,kamus,1
+ether,eter,typo (fuzzy),1
+etc,dsb,kamus,1
+etapi,tapi,kamus,1
+essensi,esensi,huruf berulang,1
+esmosi,emosi,typo (fuzzy),1
+enek,eneg,kamus,1
+fans,fan,kamus,1
+endors,endos,typo (fuzzy),1
+ending,eding,typo (fuzzy),1
+emng,memang,kamus,1
+emank,memang,kamus,1
+ellon,elon,huruf berulang,1
+elah,allah,kamus,1
+fakkkk,anjing,huruf berulang + kamus,1
+fasiltas,fasilitas,typo (fuzzy),1
+eehh,eh,huruf berulang,1
+future,futur,typo (fuzzy),1
+gantiin,menggantikan,kamus,1
+gamauuuuu,enggak mau,huruf berulang + kamus,1
+gakk,enggak,kamus,1
+gaesss,teman,huruf berulang + kamus,1
+gaakan,gasakan,typo (fuzzy),1
+gaaa,enggak,huruf berulang + kamus,1
+free,gratis,kamus,1
+feel,merasa,kamus,1
+fraud,frau,typo (fuzzy),1
+fokusin,fokuskan,afiks slang,1
+first,pertama,kamus,1
+financial,finansial,typo (fuzzy),1
+fikir,pikir,kamus,1
+ferry,fery,huruf berulang,1
+ehhh,eh,kamus,1
+eee,ee,huruf berulang,1
+dirasain,dirasakan,afiks slang,1
+disinisin,disiniskan,afiks slang,1
+diteriakin,diteriakkan,afiks slang,1
+ditempatin,ditempatkan,afiks slang,1
+ditarikin,ditarikkan,afiks slang,1
+ditambahin,ditambahkan,afiks slang,1
+ditabungin,ditabungkan,afiks slang,1
+disitu,di situ,pisah di/ke/dari,1
+disik,disdik,typo (fuzzy),1
+ditotalin,ditotalkan,afiks slang,1
+disiapin,disiapkan,afiks slang,1
+disembunyiin,disembunyikan,afiks slang,1
+disatuin,disatukan,afiks slang,1
+disambungin,disambungkan,afiks slang,1
+disahin,disahkan,afiks slang,1
+diributin,diributkan,afiks slang,1
+dititipin,dititipkan,afiks slang,1
+ditungguin,ditunggukan,afiks slang,1
+ea,ya,kamus,1
+dpotong,dipotong,kamus,1
+dy,dia,kamus,1
+duper,dupe,typo (fuzzy),1
+dudukin,dudukkan,afiks slang,1
+dtg,datang,kamus,1
+drummer,drumer,huruf berulang,1
+dptnya,dapatnya,kamus,1
+dpdri,dpri,typo (fuzzy),1
+diurusin,diurusi,kamus,1
+done,sudah,kamus,1
+doanggg,doang,huruf berulang,1
+doain,doakan,afiks slang,1
+dngan,dengan,kamus,1
+dluan,duluan,typo (fuzzy),1
+diutak,dutak,typo (fuzzy),1
+check,cek,kamus,1
+cewe,cewek,kamus,1
+gausa,enggak usah,kamus,1
+astaghfirullah,astagfirullah,typo (fuzzy),1
+ayah,bapak,kamus,1
+aware,awar,typo (fuzzy),1
+avail,aval,typo (fuzzy),1
+atw,atau,kamus,1
+attack,serang,kamus,1
+asuuuuu,anjing,huruf berulang + kamus,1
+aseng,asteng,typo (fuzzy),1
+back,kembali,kamus,1
+aseli,asli,typo (fuzzy),1
+asbri,asri,typo (fuzzy),1
+artha,arta,typo (fuzzy),1
+argument,argumen,typo (fuzzy),1
+arek,anak,kamus,1
+aq,aku,kamus,1
+ayena,ayen,typo (fuzzy),1
+badmood,murung,kamus,1
+apartment,apartemen,typo (fuzzy),1
+bangsad,bangsa,typo (fuzzy),1
+banyakk,banyak,huruf berulang,1
+bansosss,bansos,huruf berulang,1
+bangunin,bangunkan,afiks slang,1
+bangtan,bantan,typo (fuzzy),1
+bangst,bangsat,typo (fuzzy),1
+bangsatttt,bangsat,huruf berulang,1
+bangsaatttt,bangsat,huruf berulang,1
+bahay,bahayo,typo (fuzzy),1
+bangs,bangus,typo (fuzzy),1
+bangetttt,banget,kamus,1
+bangett,banget,kamus,1
+bancaan,bancan,huruf berulang,1
+bamyak,bayak,typo (fuzzy),1
+bakaln,bakalan,typo (fuzzy),1
+apun,apapun,kamus,1
+apalgi,apalagi,kamus,1
+batalin,batalkan,afiks slang,1
+ahmad,ahmadi,typo (fuzzy),1
+akkhhh,akh,huruf berulang,1
+akeh,banyak,kamus,1
+ak,aku,kamus,1
+ajarin,ajarkan,kamus,1
+ajala,ajal,typo (fuzzy),1
+airin,airkan,afiks slang,1
+ahirnya,akhirnya,typo (fuzzy),1
+alesan,alasan,kamus,1
+ahh,ah,kamus,1
+adlah,adalah,typo (fuzzy),1
+ade,adek,kamus,1
+adain,mengadakan,kamus,1
+abistu,habis,kamus,1
+abiis,habis,huruf berulang + kamus,1
+akomulasi,akumulasi,typo (fuzzy),1
+alhamdulilah,alhamdulillah,typo (fuzzy),1
+apalg,apalagi,kamus,1
+anjiiirrrr,anjing,huruf berulang + kamus,1
+apakh,apakah,typo (fuzzy),1
+apakabar,apa kabar,typo (fuzzy),1
+anjrittttttt,anjing,huruf berulang + kamus,1
+anjrit,anjing,kamus,1
+anjjjjjjj,anjing,huruf berulang + kamus,1
+anjinggggg,anjing,huruf berulang,1
+anjggg,anjing,huruf berulang + kamus,1
+allhamdulillah,alhamdulillah,typo (fuzzy),1
+anjeeenggg,anjing,huruf berulang + kamus,1
+anjay,anja,typo (fuzzy),1
+anggurin,anggurkan,afiks slang,1
+aneeeh,aneh,huruf berulang,1
+ancur,hancur,kamus,1
+ambyaaar,hancur,huruf berulang + kamus,1
+bapake,bapak,typo (fuzzy),1
+batman,batan,typo (fuzzy),1
+cemplungin,cemplungkan,afiks slang,1
+brondong,berondong,typo (fuzzy),1
+bsk,besok,kamus,1
+brubah,berubah,kamus,1
+brrti,berarti,kamus,1
+brrt,berarti,kamus,1
+brpa,berapa,kamus,1
+brother,kakak,kamus,1
+boom,bom,huruf berulang,1
+buaanyaakk,banyak,huruf berulang + kamus,1
+boolnya,bolnya,huruf berulang,1
+bodohin,bodohkan,afiks slang,1
+bodo,bodoh,kamus,1
+bntr,bentar,kamus,1
+bnr,benar,kamus,1
+bngke,bungke,typo (fuzzy),1
+bsran,bran,typo (fuzzy),1
+buata,buwata,typo (fuzzy),1
+bleguk,beguk,typo (fuzzy),1
+cacad,caca,typo (fuzzy),1
+cebokin,cebokkan,afiks slang,1
+cariin,carikan,kamus,1
+capekkkkk,kesal,huruf berulang + kamus,1
+camping,kemah,kamus,1
+cam,kamera,kamus,1
+cairinnya,cairinya,huruf berulang,1
+bwt,buat,kamus,1
+bubarin,bubarkan,afiks slang,1
+bwang,bawang,typo (fuzzy),1
+butuhin,butuhkan,afiks slang,1
+butuhe,butuh,typo (fuzzy),1
+button,buton,huruf berulang,1
+bukn,bukan,kamus,1
+budrek,bludrek,typo (fuzzy),1
+bls,balas,kamus,1
+blakan,bulakan,typo (fuzzy),1
+bbca,baca,huruf berulang + kamus,1
+beginiaan,beginian,huruf berulang,1
+berisikin,berisikkan,afiks slang,1
+berak,beol,kamus,1
+bengun,bengung,typo (fuzzy),1
+benerr,benar,kamus,1
+belih,belkih,typo (fuzzy),1
+begundhal,begundal,typo (fuzzy),1
+begimana,bagaimana,kamus,1
+beruturut,berturuti,typo (fuzzy),1
+been,ben,huruf berulang,1
+bee,be,huruf berulang,1
+because,karena,kamus,1
+beberin,beberkan,afiks slang,1
+bebaslaah,bebaslah,huruf berulang,1
+bca,baca,kamus,1
+berjaln,berjalin,typo (fuzzy),1
+bestie,besti,typo (fuzzy),1
+bkin,bikin,kamus,1
+biayain,biayakan,afiks slang,1
+bkal,bakal,kamus,1
+bisaa,bisa,kamus,1
+bilnang,binang,typo (fuzzy),1
+bilangya,bilanga,typo (fuzzy),1
+bikinin,bikin,kamus,1
+biden,binden,typo (fuzzy),1
+bgtttt,banget,kamus,1
+bet,banget,kamus,1
+bgttt,banget,kamus,1
+bgni,begini,kamus,1
+bgitu,begitu,kamus,1
+bgini,begini,kamus,1
+beurang,burang,typo (fuzzy),1
+beud,banget,kamus,1
+gaono,gano,typo (fuzzy),1
+gedeg,gedek,kamus,1
+ngaca,mengaca,kamus,1
+look,lok,huruf berulang,1
+lwt,lewat,kamus,1
+lurahe,lurah,typo (fuzzy),1
+luhut,luhu,typo (fuzzy),1
+luh,lu,kamus,1
+lucuk,lucu,kamus,1
+love,suka,kamus,1
+lokdon,lokon,typo (fuzzy),1
+maennya,mainnya,huruf berulang + kamus,1
+lokdan,lokan,typo (fuzzy),1
+listing,listring,typo (fuzzy),1
+listen,dengar,kamus,1
+lindungin,lindungkan,afiks slang,1
+limpo,limpoh,typo (fuzzy),1
+like,seperti,kamus,1
+maaaak,mak,huruf berulang + kamus,1
+mainin,mainkan,afiks slang,1
+lhaaa,lah,huruf berulang + kamus,1
+manggil,mangigil,typo (fuzzy),1
+marco,maro,typo (fuzzy),1
+manyalaaa,manyala,huruf berulang,1
+manteb,mantap,kamus,1
+mantapp,mantap,kamus,1
+mantaf,manta,typo (fuzzy),1
+manies,manifes,typo (fuzzy),1
+manfaatin,manfaatkan,afiks slang,1
+makany,makanya,kamus,1
+manage,atur,kamus,1
+mampos,mati,kamus,1
+mama,ibu,kamus,1
+maliiihhh,malih,huruf berulang,1
+maksimalin,maksimalkan,afiks slang,1
+maksain,memaksakan,kamus,1
+lhaiya,laiya,typo (fuzzy),1
+less,kursus,huruf berulang + kamus,1
+masha,mashaf,typo (fuzzy),1
+krikil,kerikil,typo (fuzzy),1
+ktentuan,ketentuan,typo (fuzzy),1
+ksini,kesini,kamus,1
+ksih,kasih,kamus,1
+ksh,kasih,kamus,1
+kryawan,karyawan,typo (fuzzy),1
+krr,kira,huruf berulang + kamus,1
+kri,kiri,kamus,1
+ktnya,katanya,kamus,1
+kr,kira,kamus,1
+kpkri,kpri,typo (fuzzy),1
+koyoke,koyok,typo (fuzzy),1
+korusi,korupsi,typo (fuzzy),1
+koruppp,korup,huruf berulang,1
+koprasi,koperasi,typo (fuzzy),1
+ktny,katanya,kamus,1
+kukkeruuuk,kukeruk,huruf berulang,1
+les,kursus,kamus,1
+last,akhir,kamus,1
+lehman,leman,typo (fuzzy),1
+ledig,leding,typo (fuzzy),1
+lebi,lebih,kamus,1
+lebara,lebaran,typo (fuzzy),1
+leading,leding,typo (fuzzy),1
+le,boleh,kamus,1
+lappet,lapet,huruf berulang,1
+kyak,kayak,kamus,1
+lanjuuutt,lanjut,huruf berulang,1
+lancat,lanca,typo (fuzzy),1
+lamaaaaaa,lama,huruf berulang + kamus,1
+lajan,lanjan,typo (fuzzy),1
+lahhh,lah,kamus,1
+laen,lain,kamus,1
+masayarakat,masyarakat,typo (fuzzy),1
+masuuk,masuk,huruf berulang,1
+kontollll,kontol,huruf berulang,1
+mnjabat,menjabat,typo (fuzzy),1
+mood,suka,kamus,1
+money,uang,kamus,1
+momen,peristiwa,kamus,1
+mnutupi,menutupi,typo (fuzzy),1
+mnunggu,menunggu,typo (fuzzy),1
+mnta,minta,kamus,1
+mngkin,mungkin,kamus,1
+mostly,sering,kamus,1
+mnentang,menentang,typo (fuzzy),1
+mna,mana,kamus,1
+mn,mana,kamus,1
+mmpu,mpu,huruf berulang,1
+mmf,maaf,kamus,1
+mlh,malah,kamus,1
+morning,pagi,kamus,1
+mrka,mereka,kamus,1
+misuhin,misuhkan,afiks slang,1
+nampak,menampak,kamus,1
+new,baru,kamus,1
+nentuin,menentukan,kamus,1
+nemen,nyemen,typo (fuzzy),1
+need,butuh,kamus,1
+napas,nafas,kamus,1
+nangkep,ngangkep,typo (fuzzy),1
+nalangi,nalang,typo (fuzzy),1
+msk,masuk,kamus,1
+nahan,menahan,kamus,1
+naaah,nah,huruf berulang,1
+muterin,mutein,typo (fuzzy),1
+munkin,mungkin,typo (fuzzy),1
+muikir,mikir,typo (fuzzy),1
+msuk,masuk,kamus,1
+mkanya,makanya,kamus,1
+mindset,pikir,kamus,1
+masyarakt,masyarakat,typo (fuzzy),1
+mebebankan,membebankan,typo (fuzzy),1
+membetuk,membentuk,typo (fuzzy),1
+membandingjan,membandingkan,typo (fuzzy),1
+meluncurkn,meluncurkan,typo (fuzzy),1
+mekingking,meringking,typo (fuzzy),1
+megang,memegang,kamus,1
+meet,selamat,huruf berulang + kamus,1
+me,aku,kamus,1
+mencla,mencela,typo (fuzzy),1
+mcm,macam,kamus,1
+mbangun,mangun,typo (fuzzy),1
+maybe,mungkin,kamus,1
+mayan,lumayan,kamus,1
+may,mau,kamus,1
+maxut,maut,typo (fuzzy),1
+membludak,membeludak,typo (fuzzy),1
+menempatin,menempatkan,afiks slang,1
+mimpiiii,mimpii,huruf berulang,1
+mersespons,merespons,typo (fuzzy),1
+milyart,milyar,typo (fuzzy),1
+mikiiirrrrr,mikir,huruf berulang,1
+mgkn,mungkin,kamus,1
+mf,maaf,kamus,1
+met,selamat,kamus,1
+mess,mes,huruf berulang,1
+mergo,mego,typo (fuzzy),1
+mengembor,mengebor,typo (fuzzy),1
+menyetujuin,menyetujukan,afiks slang,1
+menuggu,menugu,huruf berulang,1
+mentingin,mentingkan,afiks slang,1
+menpera,menera,typo (fuzzy),1
+mengumplkan,mengumpulkan,typo (fuzzy),1
+mengkambinghitamkan,mengambinghitamkan,typo (fuzzy),1
+kontolllll,kontol,huruf berulang,1
+konsen,konsentrasi,kamus,1
+gelontorin,gelontorkan,afiks slang,1
+hmm,hm,huruf berulang,1
+hobbinya,hobinya,huruf berulang,1
+hnya,hanya,kamus,1
+hny,hanya,kamus,1
+hmmmmm,hm,huruf berulang,1
+hmmmm,hm,huruf berulang,1
+hmmm,hm,huruf berulang,1
+hitungnnya,hitungnya,huruf berulang,1
+horor,seram,kamus,1
+hikss,hiks,huruf berulang,1
+hidupin,hidupkan,afiks slang,1
+hhhhh,h,huruf berulang,1
+hhhh,h,huruf berulang,1
+hente,hene,typo (fuzzy),1
+hemmmm,hem,huruf berulang,1
+hontu,hotu,typo (fuzzy),1
+how,bagaimana,kamus,1
+hbs,habis,kamus,1
+infografis,infografik,typo (fuzzy),1
+insiatif,inisiatif,typo (fuzzy),1
+insert,inset,typo (fuzzy),1
+inna,ina,huruf berulang,1
+initiator,inisiator,typo (fuzzy),1
+inisiatip,inisiatif,typo (fuzzy),1
+inilaaah,inilah,huruf berulang,1
+indonesian,indonesia,typo (fuzzy),1
+hub,hubungi,kamus,1
+indit,indi,typo (fuzzy),1
+ilaihi,ilahi,typo (fuzzy),1
+ikuu,iku,huruf berulang,1
+ikutin,mengikuti,kamus,1
+ikii,ini,huruf berulang + kamus,1
+ibuk,ibu,kamus,1
+heart,hear,typo (fuzzy),1
+hancurin,menghancurkan,kamus,1
+intiny,intin,typo (fuzzy),1
+gituh,begitu,kamus,1
+god,tuhan,kamus,1
+goblog,gobog,typo (fuzzy),1
+gmpang,gumpang,typo (fuzzy),1
+gmna,bagaimana,kamus,1
+gmana,bagaimana,kamus,1
+gitulah,begitulah,kamus,1
+gilak,gila,kamus,1
+gokil,gila,kamus,1
+gilaaa,gila,kamus,1
+getoh,geto,typo (fuzzy),1
+gess,teman,huruf berulang + kamus,1
+ges,teman,kamus,1
+gemes,gemas,kamus,1
+gembar,gemar,typo (fuzzy),1
+gokiill,gila,huruf berulang + kamus,1
+goolllll,gol,huruf berulang,1
+halahh,alah,kamus,1
+habisin,habiskan,afiks slang,1
+halah,harlah,typo (fuzzy),1
+hadeuhhh,aduh,huruf berulang + kamus,1
+hadeuh,aduh,kamus,1
+hadehhh,aduh,huruf berulang + kamus,1
+hadehh,aduh,huruf berulang + kamus,1
+haddeuh,aduh,huruf berulang + kamus,1
+haadeeuuuh,aduh,huruf berulang + kamus,1
+gorengane,gorengan,typo (fuzzy),1
+gundulmuuu,gundulmu,huruf berulang,1
+gunain,gunakan,afiks slang,1
+guaa,gua,kamus,1
+group,grup,kamus,1
+gregettt,greget,huruf berulang,1
+great,gregat,typo (fuzzy),1
+interest,interes,typo (fuzzy),1
+it,itu,kamus,1
+konglo,kongo,typo (fuzzy),1
+kerugin,kerugi,afiks slang,1
+kibulin,kibulkan,afiks slang,1
+khalifa,khalifah,typo (fuzzy),1
+ketipu,tertipu,kamus,1
+ketauan,ketahuan,kamus,1
+kesejateraan,kesejahteraan,typo (fuzzy),1
+kesampean,kesampaian,kamus,1
+kembalikn,kembalian,typo (fuzzy),1
+kiyai,kyai,typo (fuzzy),1
+kemakan,termakan,kamus,1
+kelihtan,kelihatan,typo (fuzzy),1
+keliatannya,kelihatannya,kamus,1
+kekurangn,kekurangan,typo (fuzzy),1
+kekeuh,kukuh,kamus,1
+kekean,kekeran,typo (fuzzy),1
+kipop,kipo,typo (fuzzy),1
+klanjutan,kelanjutan,typo (fuzzy),1
+kedengeran,kedengaran,kamus,1
+knapa,kenapa,typo (fuzzy),1
+komisris,komisaris,typo (fuzzy),1
+kolor,boxer,kamus,1
+kog,kok,kamus,1
+kocakk,kocak,huruf berulang,1
+kntong,kuntong,typo (fuzzy),1
+knpa,kenapa,kamus,1
+kn,kan,kamus,1
+klau,kalau,kamus,1
+kmu,kamu,kamus,1
+kmrin,kemarin,kamus,1
+kmren,kemarin,kamus,1
+klw,kalau,kamus,1
+klopp,klop,huruf berulang,1
+klen,kalian,kamus,1
+keinget,teringat,kamus,1
+kebijakanpublik,kebijakan publik,typo (fuzzy),1
+itungan,hitungan,kamus,1
+jangn,jangin,typo (fuzzy),1
+jilatinnya,jilatinya,huruf berulang,1
+jenenge,jeneng,typo (fuzzy),1
+jembot,jembrot,typo (fuzzy),1
+jelassss,jelas,huruf berulang,1
+jejangan,jenjangan,typo (fuzzy),1
+jbjb,tiba,kamus,1
+jangkan,jangkang,typo (fuzzy),1
+jng,jangan,kamus,1
+jagain,jaga,kamus,1
+jabarin,jabarkan,afiks slang,1
+iyuran,iuran,typo (fuzzy),1
+iyaaa,iya,kamus,1
+iyaa,iya,kamus,1
+ituuuu,itu,kamus,1
+jirr,anjir,kamus,1
+jngn,jangan,kamus,1
+kebawa,terbawa,kamus,1
+kaliam,kalian,kamus,1
+kdg,kadang,kamus,1
+kasi,kasih,kamus,1
+karyawn,karyawan,typo (fuzzy),1
+kanye,kane,typo (fuzzy),1
+kann,kan,kamus,1
+kamyu,kamiyu,typo (fuzzy),1
+kalera,kaldera,typo (fuzzy),1
+jogetin,berjoget,kamus,1
+kabeh,kambeh,typo (fuzzy),1
+kaaa,kak,kamus,1
+ka,kak,kamus,1
+justeru,justru,kamus,1
+jungjungan,junjungan,typo (fuzzy),1
+jujungan,junjungan,typo (fuzzy),1
+zohlim,zolim,typo (fuzzy),1

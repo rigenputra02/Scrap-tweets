@@ -1,0 +1,110 @@
+﻿Peringkat,Term,Dokumen Mengandung Term,Information Gain
+1,mending,"D6, D8",0.311278
+2,negara,"D5, D8",0.311278
+3,orang,"D2, D4",0.311278
+4,rakyat,"D5, D8",0.311278
+5,royong,"D1, D3, D4, D5",0.188722
+6,gotong,"D1, D3, D4, D5",0.188722
+7,tidak_bisa,D6,0.137925
+8,terima,D7,0.137925
+9,pot,D1,0.137925
+10,pokok,D2,0.137925
+11,pns,D1,0.137925
+12,pikir,D4,0.137925
+13,pesta,D4,0.137925
+14,pekerja,D1,0.137925
+15,pejabat,D4,0.137925
+16,patungan,D5,0.137925
+17,pakai,D6,0.137925
+18,uu,D3,0.137925
+19,noh,D2,0.137925
+20,niat,D1,0.137925
+21,wajib,D6,0.137925
+22,nasbung,D6,0.137925
+23,nama,D4,0.137925
+24,naik,D2,0.137925
+25,murah,D7,0.137925
+26,mungkin,D7,0.137925
+27,mohon,D1,0.137925
+28,miring,D4,0.137925
+29,mewah,D4,0.137925
+30,potong,D2,0.137925
+31,pph,D6,0.137925
+32,presiden,D1,0.137925
+33,sakit,D6,0.137925
+34,target,D7,0.137925
+35,tapi,D1,0.137925
+36,tanpa_wakil,D5,0.137925
+37,tanah,D2,0.137925
+38,tambah,D6,0.137925
+39,swasta,D1,0.137925
+40,susah,D2,0.137925
+41,sukarela,D4,0.137925
+42,sistem,D6,0.137925
+43,sah,D3,0.137925
+44,pribadi,D6,0.137925
+45,rusuh,D6,0.137925
+46,tidak_mau,D6,0.137925
+47,resin,D2,0.137925
+48,rela,D5,0.137925
+49,regulasi,D2,0.137925
+50,tidak_tanggung,D6,0.137925
+51,proyek,D7,0.137925
+52,program,D1,0.137925
+53,mesti,D4,0.137925
+54,ah,D2,0.137925
+55,menteri,D1,0.137925
+56,ajaib,D3,0.137925
+57,besar,D7,0.137925
+58,masyarakat,D4,0.137925
+59,gajiya,D6,0.137925
+60,developer,D7,0.137925
+61,cuman,D6,0.137925
+62,cina,D7,0.137925
+63,cari,D8,0.137925
+64,butuh,D2,0.137925
+65,buruh,D6,0.137925
+66,buka,D7,0.137925
+67,bin,D3,0.137925
+68,berat,D1,0.137925
+69,harga,D2,0.137925
+70,benar,D2,0.137925
+71,belum_rumah,D4,0.137925
+72,beli,D6,0.137925
+73,batas,D7,0.137925
+74,bantu,D4,0.137925
+75,bagaimana,D8,0.137925
+76,atur,D2,0.137925
+77,asing,D7,0.137925
+78,asa,D1,0.137925
+79,alternatif,D8,0.137925
+80,golong,D1,0.137925
+81,goblok,D2,0.137925
+82,harus,D4,0.137925
+83,investasi,D7,0.137925
+84,masa,D4,0.137925
+85,manfaat,D7,0.137925
+86,maksaaneh,D3,0.137925
+87,maks,D7,0.137925
+88,makin,D4,0.137925
+89,mafia,D2,0.137925
+90,luat,D7,0.137925
+91,lu,D2,0.137925
+92,lihat,D7,0.137925
+93,korupsi,D2,0.137925
+94,kesan,D8,0.137925
+95,keran,D7,0.137925
+96,kena,D1,0.137925
+97,kau,D4,0.137925
+98,kasihan,D6,0.137925
+99,juta,D6,0.137925
+100,jawa,D7,0.137925
+101,jangan_paksa,D4,0.137925
+102,jangan,D4,0.137925
+103,ya,D6,0.137925
+104,kok,"D2, D3, D5",0.048795
+105,kayak,"D4, D6, D7",0.048795
+106,tapera,"D1, D3, D6, D7, D8",0.048795
+107,rumah,"D2, D6, D7",0.048795
+108,gaji,"D1, D2, D7",0.048795
+109,bikin,"D2, D7",0.0
